@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Design Craft"
+  short_description: "Design responsive websites with a distinct visual identity"
+  default_prompt: "Use $web-design-craft to design a responsive website around the primary task of its visitors."
